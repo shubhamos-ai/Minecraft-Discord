@@ -73,3 +73,4 @@ async def check_punishments(client):
 
         # Run every 5 seconds
         await asyncio.sleep(5)
+# Matrix activity pulse - 2026-12-08
